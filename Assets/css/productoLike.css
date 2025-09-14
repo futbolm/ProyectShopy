@@ -1,0 +1,141 @@
+.separacionLike{
+    margin: 50px 0px;
+}
+.flexContenedorLike{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 40px 0px;
+
+}
+.Like{
+    border: 2px solid var(--grisMarco);
+    padding: 20px ;
+    width: 300px;
+    position: relative;
+}
+.ContenedorImgLike{
+  position: relative;
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+}
+.ContenedorImgLike img{
+    position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.4s ease-in-out;
+}
+
+.ContenedorImgLike .img-hover{
+     opacity: 0;
+}
+
+.Like:hover .ContenedorImgLike .img-hover {
+  opacity: 1;
+}
+
+.Like:hover .ContenedorImgLike .img-mostrada {
+  opacity: 0;
+}
+
+.flexArrowsLikeTitle{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.flexArrowsLike{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+}
+.flexArrowsLike .ArrowsLike{
+    background-color: var(--grisClaro);
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    transition: all ease .3s;
+}
+
+.flexArrowsLike .ArrowsLike:hover{
+    background-color: var(--orange);
+}
+.ContenedorInfoLike h3{
+    font-size: 18px;
+    line-height: 1.2;
+    color: black;
+}
+
+.flexStarLike{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0px;
+}
+
+.flexStarLike .starLike{
+    color: var(--orange);
+}
+.ContenedorInfoLike .PrecioLike{
+    font-size: 20px;
+    color: black;
+    font-weight: 700;
+}
+.BtnLike{
+    margin: 10px 0px;
+   
+}
+.BtnLike a button{
+    width: 100%;
+    background-color: var(--grisClaro);
+    border: none;
+    padding: 14px 0px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all ease .3s;
+     cursor: pointer;
+}
+
+.BtnLike a button:hover{
+    background-color: var(--orange);
+}
+
+.LikEnlace{
+    color: black;
+}
+
+.FlexIconoLIke{
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 15px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.FlexIconoLIke .iconoLike{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--grisClaro);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all ease .3s;
+    cursor: pointer;
+    display: none;
+}
+
+.Like:hover .FlexIconoLIke .iconoLike{
+    display: flex;
+}
+.FlexIconoLIke .iconoLike:hover{
+    background-color: var(--orange);
+}

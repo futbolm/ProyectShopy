@@ -1,0 +1,204 @@
+.separacionDetalle{
+    margin: 80px 0px;
+}
+.FlexContenedorDetalle{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+
+}
+
+.flexContenedorImgDetalle{
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    width: 600px;
+}
+
+.contenedorImgPrincipal{
+    width: 350px;
+    border: 2px solid rgb(145, 143, 143);
+    border-radius: 10px;
+    height: 420px;
+    cursor: pointer;
+}
+.contenedorImgPrincipal img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+    overflow: hidden;
+}
+
+.FlexcontenedorImgPequeñas{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-direction: column;
+    cursor: pointer;
+}
+.FlexcontenedorImgPequeñas img{
+    width: 130px;
+    height: 130px;
+    border: 1px solid black;
+    border-radius: 10px;
+    opacity: 0.5;
+
+}
+
+.FlexcontenedorImgPequeñas img.selected-active{
+    border: 2px solid var(--orange);
+    opacity: 1;
+}
+
+.contenedorInfoDetalle{
+    width: 400px;
+}
+
+.contenedorInfoDetalle .titleDetalle{
+    font-size: 24px;
+    line-height: 1;
+    font-weight: 400;
+}
+
+.flexEstrellasDetalle{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 0px;
+}
+
+.typeDetalle{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.typeDetalle span{
+    padding-left: 5px;
+}
+
+.flexInputs{
+    display: flex;
+    align-items: center;
+}
+.flexInputs input{
+    width: 45px;
+    height: 45px;
+    text-align: center;
+    outline: none;
+    background-color: white;
+    border: none;
+    border: 1px solid black;
+    color: black;
+    border-bottom-left-radius: 5px;
+    border-top-left-radius: 5px;
+}
+/* Quitar flechas del input*/
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+
+
+.flexContador{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.flexContadores{
+    display: flex;
+    flex-direction: column;
+  
+    
+ 
+}
+.flexContadores .contador{
+    border: 1px solid black;
+    width: 100%;
+    height: 100%;
+    width: 35px;
+    height: 23px;
+    text-align: center;
+    cursor: pointer;
+ 
+    
+}
+
+ .contador:nth-child(1){
+    border-top-right-radius: 5px;
+}
+ .contador:nth-child(2){
+    border-bottom-right-radius: 5px;
+}
+
+.btnDetalle{
+    margin: 20px 0px;
+}
+.btnDetalle a button{
+    padding: 14px 0px;
+    width: 50%;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--orange);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+@media (max-width:1015px ) {
+ .contenedorInfoDetalle{
+    width: 350px;
+ }
+ .flexContenedorImgDetalle{
+    width: 450px;
+ }
+}
+
+@media (max-width:900px ) {
+ .FlexContenedorDetalle{
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+ }
+ .contenedorInfoDetalle{
+    width: 70%;
+    justify-content: center;
+ }
+ .separacionDetalle{
+    margin: 40px 0px;
+ }
+}
+
+@media (max-width:500px ) {
+ .flexContenedorImgDetalle{
+    flex-direction: column-reverse;
+    width: 300px;
+    gap: 20px;
+ }
+ .FlexcontenedorImgPequeñas{
+    display: flex;
+    flex-direction: row;
+ }
+ .FlexcontenedorImgPequeñas img{
+    width: 90px;
+    height:90px;
+ }
+ .contenedorImgPrincipal{
+    width:100%; 
+ }
+ .contenedorInfoDetalle{
+    width: 100%;
+    padding: 20px ;
+ }
+ .btnDetalle a button{
+    width: 100%;
+ }
+}

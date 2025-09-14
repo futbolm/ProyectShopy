@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú Responsive Sidebar</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="submenus.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <!-- Link Swiper's CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="Assets/css/style.css">
+  <link rel="stylesheet" href="Assets/css/swipper.css">
+  <link rel="stylesheet" href="Assets/css/cards.css">
+  <link rel="stylesheet" href="Assets/css/categories.css">
+  <link rel="stylesheet" href="Assets/css/trending.css">
+  <link rel="stylesheet" href="Assets/css/colores.css">
+  <link rel="stylesheet" href="Assets/css/bannerAnuncio.css">
+  <link rel="stylesheet" href="Assets/css/shop.css">
+  <link rel="stylesheet" href="Assets/css/shopBy.css">
+  <link rel="stylesheet" href="Assets/css/resena.css">
+  <link rel="stylesheet" href="Assets/css/footer.css">
+  <link rel="stylesheet" href="Assets/css/detalleProducto.css">
+  <link rel="stylesheet" href="Assets/css/productoLike.css">
+</head>
+<body>
+  <!-- BARRA SUPERIOR -->
+<!--    
+  <div class="top-bar">
+    <div>Sobre nosotros | Blog | Contacto | Preguntas Frecuentes</div>
+    <div>Ahorre 20% con el código FLAT26OFF</div>
+  </div>
+-->
+  <!-- HEADER -->
+  <header class="header-bg">
+    <div class="header">
+        <div class="flex-header">
+          <div class="hamburger" id="hamburger">☰</div>
+    <div class="logo"><a href="index.html"><h2>TOOL<span>PART</span></h2></a></div>
+        </div>
+    <div class="search">
+      <input type="text" placeholder="Buscar">
+      <i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+    <div class="icons">
+
+      <div class="flexIcon"> <a href=""><i class="fa-solid fa-phone"></i> <p class="phone">+987456321</p></a></div>
+      <div class="flexIcon"><a href=""><i class="fa-solid fa-user"></i> <p class="login">Login</p></a></div>
+      <div class="flexIcon"><a href=""><i class="fa-solid fa-cart-shopping"></i> <p>(0)</p></a> </div>
+      
+    </div>      
+    </div>
+  </header>
+
+  <!-- NAV DESKTOP -->
+  <!--   
+  <nav>
+    <ul>
+      <li>Examinar categorías</li>
+      <li>Hogar</li>
+      <li>Nuestra tienda</li>
+      <li>Especial</li>
+      <li>Categorías</li>
+      <li>Mejores ofertas</li>
+      <li>Elementos</li>
+    </ul>
+  </nav>
+-->
+<!-- NAV DESKTOP -->
+<section>
+  <div class="w100">
+    <div class="flexContenedorMenus">
+      <a href="">
+        <p>HOME</p>
+      </a>
+      <a href="">
+        <p>Our Store</p>
+      </a>
+      <a href="">
+        <p>Special Sale <span>Sale</span></p>
+      </a>
+
+      <a href="">
+        <p>Categories <span>Sale</span></p>
+      </a>
+
+      <a href="">
+        <p>Top Deals</p>
+      </a>
+
+      
+
+
+    </div>
+
+    <div class="linea-recta"></div>
+  </div>
+</section>
+
+
+  <!-- SIDEBAR -->
+  <div class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <h3>Menú</h3>
+      <span id="closeBtn" style="cursor:pointer;font-size:20px;">✖</span>
+    </div>
+    <ul>
+      <li>Hogar</li>
+      <li>Nuestra Tienda +</li>
+      <li>Especial</li>
+      <li>Categorías</li>
+      <li>Mejores Ofertas +</li>
+      <li>Elementos</li>
+      <li>Abrasivos</li>
+      <li>Herramientas de corte +</li>
+      <li>Martillos</li>
+      <li>Clavadoras</li>
+      <li>Tijeras</li>
+      <li>Arandelas</li>
+      <li>Herramientas eléctricas +</li>
+      <li>Cargadores</li>
+    </ul>
+  </div>
+
+  <div class="search1">
+      <input type="text" placeholder="Buscar">
+      <i class="fa-solid fa-magnifying-glass"></i>
+  </div>
+
+  <section class="separacionDetalle">
+    <div class="w100">
+        <div class="FlexContenedorDetalle">
+        <div class="flexContenedorImgDetalle">
+            <div class="contenedorImgPrincipal">
+                <img  class="ImgPrincipal" src="https://demo-toolpart.myshopify.com/cdn/shop/files/23.jpg?v=1711077648" alt="">
+            </div>
+            <div class="FlexcontenedorImgPequeñas">
+                <img class="miniatura" src="https://demo-toolpart.myshopify.com/cdn/shop/files/23_02.jpg?v=1711077648&width=260" alt="">
+                <img class="miniatura" src="https://demo-toolpart.myshopify.com/cdn/shop/files/23_03.jpg?v=1711077649&width=260" alt="">
+                <img class="miniatura" src="https://demo-toolpart.myshopify.com/cdn/shop/files/23.jpg?v=1711077648&width=260" alt="">
+
+            </div>
+        </div>
+
+        <div class="contenedorInfoDetalle">
+            <h2 class="titleDetalle">Cicular Saew  Skil Carbine  Tipped Lightweight Corded</h2>
+            <div class="flexEstrellasDetalle">
+                <div class="starDetalle">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <div>(0)</div>
+            </div>
+
+            <div class="typeDetalle">
+                <p>Type: <span>Cutters</span></p>
+                <p>Tags: <span>Cutters</span></p>
+                <p>Collections: <span>Cable Cutters,Cutter Tools, Our Store, Pipe Cutters</span></p>
+                <p>Availability: <span>In Stock</span></p>
+
+                <form action="" id="producto-form" method="post">
+                    <div class="flexContador">
+                    <p>Quantity</p>
+                    <div class="flexInputs">
+                        <input type="number" value="0" id="contador" name="contador" readonly>
+
+                        <div class="flexContadores">
+                            <div class="contador" id="decrementar">-</div>
+                            <div class="contador" id="incrementar"">+</div>
+                        </div>
+                    </div>
+                
+                </div>
+                <div class="btnDetalle" id="agregar-carrito"><a href=""><button>Add to cart</button></a></div>
+                </form>
+            </div>
+
+        </div>
+    </div>
+    </div>
+  </section>
+
+  <section class="separacionLike">
+    <div class="w100">
+        <div class="flexArrowsLikeTitle">
+            <h2>You may also like</h2>
+            <div class="flexArrowsLike">
+                <div class="ArrowsLike" id="ArrowPreveLike"><i class="fa-solid fa-arrow-left"></i></div>
+                <div class="ArrowsLike" id="arrowNexteLike"><i class="fa-solid fa-arrow-right"></i></div>
+            </div>
+        </div>
+        <div class="flexContenedorLike">
+            <a href="detalleProducto.html" class="LikEnlace">
+                <div class="Like">
+                    <div class="ContenedorImgLike">
+                        <img class="img-mostrada" src="//demo-toolpart.myshopify.com/cdn/shop/files/19.jpg?v=1711022939&width=533" alt="">
+                        <img class="img-hover" src="//demo-toolpart.myshopify.com/cdn/shop/files/24_02.jpg?v=1711077790&width=533" alt="">
+                    </div>
+                    <div class="ContenedorInfoLike">
+                        <h3>Milwaukee 2458-21 M12 Cordless Palm Nailer</h3>
+                        <div class="flexStarLike">
+                            <div class="starLike">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+
+                            <div>(0)</div>
+                        </div>
+                        <div class="PrecioLike">$1.00</div>
+                        <div class="BtnLike"><a href=""><button>Add to card</button></a></div>
+                    </div>
+
+                    <div class="FlexIconoLIke">
+                        <div class="iconoLike">
+                        <i class="fa-solid fa-eye"></i>
+                        </div>
+
+                        <div class="iconoLike">
+                        <i class="fa-solid fa-shuffle"></i>
+                        </div>
+                        <div class="iconoLike"> 
+                        <i class="fa-solid fa-heart"></i>
+                        </div>
+                    </div>
+                </div>
+            </a>
+            <a href="detalleProducto.html" class="LikEnlace">
+                <div class="Like">
+                    <div class="ContenedorImgLike">
+                        <img class="img-mostrada" src="//demo-toolpart.myshopify.com/cdn/shop/files/20.jpg?v=1711023091&width=533" alt="">
+                        <img class="img-hover" src="//demo-toolpart.myshopify.com/cdn/shop/files/20_02.jpg?v=1711023091&width=533" alt="">
+                    </div>
+                    <div class="ContenedorInfoLike">
+                        <h3>Milwaukee 2458-21 M12 Cordless Palm Nailer</h3>
+                        <div class="flexStarLike">
+                            <div class="starLike">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+
+                            <div>(0)</div>
+                        </div>
+                        <div class="PrecioLike">$1.00</div>
+                        <div class="BtnLike"><a href=""><button>Add to card</button></a></div>
+                    </div>
+                    <div class="FlexIconoLIke">
+                        <div class="iconoLike">
+                        <i class="fa-solid fa-eye"></i>
+                        </div>
+
+                        <div class="iconoLike">
+                        <i class="fa-solid fa-shuffle"></i>
+                        </div>
+                        <div class="iconoLike"> 
+                        <i class="fa-solid fa-heart"></i>
+                        </div>
+                    </div>
+                </div>
+            </a>
+            <a href="detalleProducto.html" class="LikEnlace">
+                <div class="Like">
+                    <div class="ContenedorImgLike">
+                        <img class="img-mostrada" src="//demo-toolpart.myshopify.com/cdn/shop/files/24.jpg?v=1711077790&width=533" alt="">
+                        <img class="img-hover" src="//demo-toolpart.myshopify.com/cdn/shop/files/24_02.jpg?v=1711077790&width=533" alt="">
+                    </div>
+                    <div class="ContenedorInfoLike">
+                        <h3>Milwaukee 2458-21 M12 Cordless Palm Nailer</h3>
+                        <div class="flexStarLike">
+                            <div class="starLike">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+
+                            <div>(0)</div>
+                        </div>
+                        <div class="PrecioLike">$1.00</div>
+                        <div class="BtnLike"><a href=""><button>Add to card</button></a></div>
+                    </div>
+                    <div class="FlexIconoLIke">
+                        <div class="iconoLike">
+                        <i class="fa-solid fa-eye"></i>
+                        </div>
+
+                        <div class="iconoLike">
+                        <i class="fa-solid fa-shuffle"></i>
+                        </div>
+                        <div class="iconoLike"> 
+                        <i class="fa-solid fa-heart"></i>
+                        </div>
+                    </div>
+                </div>
+            </a>
+            <a href="detalleProducto.html" class="LikEnlace">
+                <div class="Like">
+                    <div class="ContenedorImgLike">
+                        <img class="img-mostrada" src="//demo-toolpart.myshopify.com/cdn/shop/files/19.jpg?v=1711022939&width=533" alt="">
+                        <img class="img-hover" src="//demo-toolpart.myshopify.com/cdn/shop/files/24_02.jpg?v=1711077790&width=533" alt="">
+                    </div>
+                    <div class="ContenedorInfoLike">
+                        <h3>Milwaukee 2458-21 M12 Cordless Palm Nailer</h3>
+                        <div class="flexStarLike">
+                            <div class="starLike">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+
+                            <div>(0)</div>
+                        </div>
+                        <div class="PrecioLike">$1.00</div>
+                        <div class="BtnLike"><a href=""><button>Add to card</button></a></div>
+                    </div>
+                    <div class="FlexIconoLIke">
+                        <div class="iconoLike">
+                        <i class="fa-solid fa-eye"></i>
+                        </div>
+
+                        <div class="iconoLike">
+                        <i class="fa-solid fa-shuffle"></i>
+                        </div>
+                        <div class="iconoLike"> 
+                        <i class="fa-solid fa-heart"></i>
+                        </div>
+                    </div>
+                </div>
+            </a>
+            <a href="detalleProducto.html" class="LikEnlace">
+                <div class="Like">
+                    <div class="ContenedorImgLike">
+                        <img class="img-mostrada" src="//demo-toolpart.myshopify.com/cdn/shop/files/22_02.jpg?v=1711023350&width=533" alt="">
+                        <img class="img-hover" src="//demo-toolpart.myshopify.com/cdn/shop/files/22.jpg?v=1711023350&width=533" alt="">
+                    </div>
+                    <div class="ContenedorInfoLike">
+                        <h3>Milwaukee 2458-21 M12 Cordless Palm Nailer</h3>
+                        <div class="flexStarLike">
+                            <div class="starLike">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+
+                            <div>(0)</div>
+                        </div>
+                        <div class="PrecioLike">$1.00</div>
+                        <div class="BtnLike"><a href=""><button>Add to card</button></a></div>
+                    </div>
+                    <div class="FlexIconoLIke">
+                        <div class="iconoLike">
+                        <i class="fa-solid fa-eye"></i>
+                        </div>
+
+                        <div class="iconoLike">
+                        <i class="fa-solid fa-shuffle"></i>
+                        </div>
+                        <div class="iconoLike"> 
+                        <i class="fa-solid fa-heart"></i>
+                        </div>
+                    </div>
+                </div>
+            </a>
+            <a href="detalleProducto.html" class="LikEnlace">
+                <div class="Like">
+                    <div class="ContenedorImgLike">
+                        <img class="img-mostrada" src="https://demo-toolpart.myshopify.com/cdn/shop/files/21_02.jpg?v=1711023251&width=720" alt="">
+                        <img class="img-hover" src="https://demo-toolpart.myshopify.com/cdn/shop/files/21.jpg?v=1711023251&width=720" alt="">
+                    </div>
+                    <div class="ContenedorInfoLike">
+                        <h3>Milwaukee 2458-21 M12 Cordless Palm Nailer</h3>
+                        <div class="flexStarLike">
+                            <div class="starLike">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+
+                            <div>(0)</div>
+                        </div>
+                        <div class="PrecioLike">$1.00</div>
+                        <div class="BtnLike"><a href=""><button>Add to card</button></a></div>
+                    </div>
+                    <div class="FlexIconoLIke">
+                        <div class="iconoLike">
+                        <i class="fa-solid fa-eye"></i>
+                        </div>
+
+                        <div class="iconoLike">
+                        <i class="fa-solid fa-shuffle"></i>
+                        </div>
+                        <div class="iconoLike"> 
+                        <i class="fa-solid fa-heart"></i>
+                        </div>
+                    </div>
+                </div>
+            </a>
+
+        </div>
+    </div>
+  </section>
+
+
+ <footer>
+    <div class="w100">
+      <div class="flexContenedorFooter">
+      <div class="footer">
+        <h3 class="toolpart">TOOLPART</h3>
+        <p class="toolpartParrafo">Tienda No 6, Ibrahim Tower, Station Road, Bhayander (w), Maharashtra, 400064</p>
+        <div class="flexRedes">
+          <div class="redes">
+            <i class="fa-brands fa-facebook"></i>
+          </div>
+          <div class="redes">
+            <i class="fa-brands fa-facebook"></i>
+          </div>
+          <div class="redes">
+            <i class="fa-brands fa-facebook"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer">
+        <h4 class="subttitleFooter">Need Help?</h4>
+        <div class="contacto"><a href=""><i class="fa-solid fa-phone"></i> +00 123-456</a> </div>
+        <div>
+          <p>Monday - Friday : 9:00 - 18:00</p>
+          <p>Saturday : 9:00 - 14:00</p>
+        </div>
+        <div class="contacto"><a href=""><i class="fa-solid fa-envelope"></i></a> demo@example.com</div>
+      </div>
+
+      <div class="footer">
+        <h3 class="subttitleFooter">Information</h3>
+        <div class="flexInformation">
+          <p><a href="">About Us</a></p>
+          <p><a href="">Contac</a></p>
+          <p><a href="">Compare</a></p>  
+          <p><a href="">FAQs</a></p>
+          <p><a href="">Wishlist</a></p>
+        </div>
+      </div>
+
+      <div class="footer">
+        <h3 class="subttitleFooter">Quick Links</h3>
+        <div class="flexInformation">
+          <p><a href="">Contact Information</a></p>
+          <p><a href="">Privacy Policy</a></p>
+          <p><a href="">Refund Policy</a></p>  
+          <p><a href="">Shipping Policy</a></p>
+          <p><a href="">Terms of Service</a></p>
+        </div>
+      </div>
+
+
+      <div class="footer">
+        <h3 class="subttitleFooter">Extra Links</h3>
+        <div class="flexInformation">
+          <p><a href="">Our Store</a></p>
+          <p><a href="">Accessories</a></p>
+          <p><a href="">Hammers</a></p>  
+          <p><a href="">Washers</a></p>
+          <p><a href="">Pounding</a></p>
+        </div>
+      </div>
+
+    </div>
+    </div>
+  </footer>
+
+  <script>
+      const hamburger = document.getElementById("hamburger");
+      const sidebar = document.getElementById("sidebar");
+      const closeBtn = document.getElementById("closeBtn");
+
+      // Abrir sidebar
+      hamburger.addEventListener("click", () => {
+        sidebar.classList.add("active");
+      });
+
+      // Cerrar con el botón
+      closeBtn.addEventListener("click", () => {
+        sidebar.classList.remove("active");
+      });
+
+      // Cerrar al hacer clic fuera del sidebar
+      document.addEventListener("click", (e) => {
+      if (
+        sidebar.classList.contains("active") &&      // si está abierto
+        !sidebar.contains(e.target) &&               // si no clickeo dentro del sidebar
+        e.target !== hamburger                       // ni en el botón de hamburguesa
+      ) {
+        sidebar.classList.remove("active");
+      }
+    });
+
+  </script>
+  <script src="sub.js"></script>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      spaceBetween: 30,
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+    });
+  </script>
+
+  <script src="Assets/js/categories.js"></script>
+  <script src="Assets/js/trending.js"></script>
+  <script src="Assets/js/shop.js"></script>
+  <script src="Assets/js/shopby.js"></script>
+  <script src="Assets/js/resena.js"></script>
+  <script src="Assets/js/imagenes.js"></script>
+  <script src="Assets/js/agregarCarrito.js"></script>
+  <script src="Assets/js/productoLike.js"></script>
+</body>
+</html>
+
